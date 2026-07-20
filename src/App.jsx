@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 
 function App() {
-  const API_URL = "https://ems-backend-b1eq.onrender.com/employees";
-
+const API_URL = import.meta.env.VITE_API_URL;
+  
   const [employees, setEmployees] = useState([]);
 
   const [formData, setFormData] = useState({
