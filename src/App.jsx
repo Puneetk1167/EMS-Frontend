@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 function App() {
-  const API_URL = "https://ems-backend-3-812o.onrender.com/employees";
+  const API_URL = "https://ems-backend-b1eq.onrender.com/employees";
 
   const [employees, setEmployees] = useState([]);
 
